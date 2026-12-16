@@ -1,0 +1,5 @@
+body{margin:0;background:#0a0f1c}
+a:hover,button:hover{opacity:.85}
+@keyframes subir{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@supports (animation-timeline:view()){.rv{animation:subir linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}
+@media (prefers-reduced-motion:reduce){.rv{animation:none!important}}
